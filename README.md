@@ -121,6 +121,7 @@
 | [Obsidian](https://obsidian.md) | 本地 MD 笔记 | 🆓 完全免费 |
 | [Diffchecker](https://diffchecker.com) | 文本差异对比 | 🆓 完全免费 |
 | [WordCounter](https://wordcounter.net) | 字数统计 | 🆓 完全免费 |
+| [Text Tool Shed](https://texttoolshed.com/) | 在浏览器本地统计字数、比较草稿及清理文本 | 🆓 完全免费 |
 | [CJK Fonts](https://fonts.google.com) | Google 字体库 | 🆓 完全免费 |
 
 ## 🖼 图片处理
