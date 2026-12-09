@@ -242,6 +242,7 @@
 | [IT-Tools](https://it-tools.tech) | 30+ | 开源自部署工具箱 | ✅ 可自部署 |
 | [DevUtils](https://devutils.com) | 20+ | macOS 原生应用 | ✅ 完全本地 |
 | [He3](https://he3.app) | 200+ | 客户端工具箱 | ✅ 完全本地 |
+| [Device Tool Shed](https://devicetoolshed.com/) | 20+ | 在浏览器检查键盘、鼠标、显示器、摄像头、麦克风和游戏手柄。 | ✅ 本地运行 |
 
 ---
 
