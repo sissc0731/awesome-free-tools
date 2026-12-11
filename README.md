@@ -91,6 +91,7 @@
 |------|------|----------|
 | [ChatGPT](https://chat.openai.com) | OpenAI AI 对话 | 🆓 免费层 (GPT-4o mini) |
 | [Claude](https://claude.ai) | Anthropic AI 助手 | 🆓 免费层 |
+| [WhisperWeb 语音转文字](https://whisperweb.art/zh) | 免安装浏览器端 Whisper 多语种语音转文字与 SRT 字幕生成工具（支持 100+ 语种与 MP4 音频提取） | 🆓 免费层 |
 | [Gemini](https://gemini.google.com) | Google AI 助手 | 🆓 免费层 |
 | [DeepSeek](https://chat.deepseek.com) | 国产大模型 | 🆓 完全免费 |
 | [Kimi](https://kimi.moonshot.cn) | 长文本 AI 助手 | 🆓 免费层 |
