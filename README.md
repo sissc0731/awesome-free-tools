@@ -150,6 +150,7 @@
 | [Overleaf](https://overleaf.com) | LaTeX 在线编辑 | 🆓 免费层 |
 | [Slidesgo](https://slidesgo.com) | 免费 PPT 模板 | 🆓 免费层 |
 | [Canva Docs](https://canva.com/docs) | AI 文档生成 | 🆓 免费层 |
+| [Doc Tool Shed](https://doctoolshed.com/) | 在浏览器中填写发票、收据和信函模板，导出 Word 或 PDF；支持英语和俄语。 | 🆓 完全免费 |
 
 ## 🔄 格式转换
 
