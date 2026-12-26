@@ -100,6 +100,7 @@
 | [Hugging Face](https://huggingface.co) | AI 模型社区 | 🆓 完全免费 |
 | [Perplexity](https://perplexity.ai) | AI 搜索引擎 | 🆓 免费层 |
 | [Poe](https://poe.com) | 多模型聚合 | 🆓 免费层 |
+| [数卡星球 Shuka Planet](https://shukaplanet.com/) | AI订阅比价（ChatGPT Plus/Claude/Gemini多家报价对比，免费公开JSON API）；运营方自荐，自营Plus ¥118/月并单独标注 | 🆓 完全免费 |
 | [Midjourney](https://midjourney.com) | AI 图片生成 | 🆓 有限免费 |
 | [Stable Diffusion](https://stability.ai) | 开源 AI 图片生成 | 🆓 完全免费 |
 | [Leonardo.ai](https://leonardo.ai) | AI 图片生成 | 🆓 免费层 |
