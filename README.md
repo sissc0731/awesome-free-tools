@@ -127,6 +127,7 @@
 
 | 工具 | 说明 | 免费程度 |
 |------|------|----------|
+| [LobbyClip 双照片排版](https://www.lobbyclip.com/) | 免费预览双照片排版并下载 PNG，无需注册；独立的视频生成功能付费 | 照片排版免费 |
 | [TinyPNG](https://tinypng.com) | 智能 PNG/JPEG 压缩 | 🆓 免费层 |
 | [Squoosh](https://squoosh.app) | Google 图片压缩 | 🆓 完全免费 |
 | [Photopea](https://photopea.com) | 在线版 Photoshop | 🆓 免费层(广告) |
