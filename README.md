@@ -137,6 +137,7 @@
 | [BgRemover](https://bgremover.ai) | AI 去背景 | 🆓 免费层 |
 | [Upscale.media](https://upscale.media) | AI 图片放大 | 🆓 免费层 |
 | [SVGOMG](https://jakearchibald.github.io/svgomg) | SVG 优化压缩 | 🆓 完全免费 |
+| [APEXER 免费图视预检工具箱](https://apexerai.com/free-tools) | 7 款免登录零上传浏览器本地图片与 9:16 视频合规自检工具（白底检查/批量补白ZIP/长图切图/PNG白边与XMP检测） | 🆓 完全免费 |
 
 ## 📄 文档 & PDF
 
